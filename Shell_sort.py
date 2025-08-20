@@ -11,7 +11,10 @@ def shell_sort(arr):
                 j-=gap
             arr[j]=anchor
         gap=gap//2
-    
+
+
+
 arr=[21,38,29,17,4,25,11,32,9]
 shell_sort(arr)
+
 print(arr)
